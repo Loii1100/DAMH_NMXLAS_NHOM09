@@ -3,7 +3,7 @@
 # SosanhTTOtsuvaK-means
 # So sách thuật toán Otsu va thuật toán K-means
 ## Nhóm thực hiện: 09_NMXLA_HK242
-## Giảng viên: Đỗ Hữu Quân
+## Giảng viên: TS.Đỗ Hữu Quân
 
 # Giới thiệu
 Đồ án này nhằm mục đích áp dụng thuật toán Otsu và thuật toán K-Means để thực hiện phân đoạn ảnh — một trong những bước cơ bản và quan trọng trong xử lý ảnh số.
